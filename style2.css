@@ -1,0 +1,25 @@
+/*link de hoobies*/
+body {background-color: rgb(224,249,220);}
+body{ background-image:  url(fundo2.jpg); background-repeat: no-repeat; background-position: center top; background-size: 105% auto;}
+
+h1{color: rgb(10, 179, 122);}
+p {color: rgb(71, 109, 71);}
+img {border: 3px dashed rgb(255, 157, 222); border-radius: 10px;}
+.link{text-align: center;color: white;background-color: rgb(80, 134, 101); border-radius: 10px; padding: 10px;margin: 20px auto;max-width:  900px;border: 3px double rgb(134, 214, 151)}
+li{list-style-image: url(tasy\ \(2\).png); list-style-position: outside;font-size: 20px;}
+nav a{
+    background-color: rgb(237,190,229);
+    text-decoration: none;
+    border: 1px solid rgb(190,94,155);
+    padding: 6px 14px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 13px;
+    display: inline-block;
+}
+nav a:hover{
+    background-color: rgb(194,237,168);
+}
+nav a:active{background-color: rgb(190,237,124);}
+strong {color: crimson;}
+b{color: rgb(170,171,174);}

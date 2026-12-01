@@ -1,0 +1,27 @@
+/*link do index*/
+body{background-color: rgb(179, 233, 108);} 
+h1{color: rgb(196, 80, 167);} 
+p{color: rgb(22, 22, 22);}
+img {border: 3px dashed rgb(163, 223, 85); border-radius: 10px;}
+nav a{
+    background-color: rgb(237,190,229);
+    text-decoration: none;
+    border: 1px solid rgb(190,94,155);
+    padding: 6px 14px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 13px;
+    display: inline-block;
+}
+nav a:hover{
+    background-color: rgb(194,237,168);
+}
+nav a:active{background-color: rgb(190,237,124);}
+div{ background: radial-gradient(rgb(184,249,190), rgb(255,212,229));
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 25px;
+    border-bottom: 5px solid rgb(241,110,185);}
+    .botao{transition: 0.5s;}
+    .botao:hover{transform: rotate(15deg);}
+    footer{background-color: rgb(211, 255, 199);text-align: center;padding: 15px;font-size: 13px;  border-bottom: 5px solid rgb(241,110,185);}

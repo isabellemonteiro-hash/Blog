@@ -1,0 +1,95 @@
+/*link culinária*/
+body {
+  background-color: rgb(255, 192, 203);
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-image:  url(strawberry.webp); background-repeat: no-repeat; background-position: center top; background-size: 105% auto;
+}
+
+h2 { color: rgb(200, 65, 83); }
+h3 { color: indianred; }
+p  { color: rgb(238, 102, 102); }
+
+li {
+  color: rgb(255, 82, 82);
+  list-style-image: url(sticker2.png);
+  list-style-position: inside;
+  font-size: 16px;
+}
+
+img {
+  border: 3px dashed rgb(157, 255, 162);
+  border-radius: 10px;
+}
+.receita {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 25px;
+  background: conic-gradient(rgba(242, 174, 174, 0.849), rgba(255, 219, 166, 0.836), rgba(235, 255, 164, 0.829), rgb(255,212,229), rgb(242,174,174));
+  border: 2px solid rgb(194,237,168);
+  border-radius: 15px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 850px;
+  text-align: left;
+}
+
+.receita-imagem {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.receita-imagem img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+.receita-imagem p {
+  font-size: 14px;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.receita-texto {
+  flex: 1;
+}
+
+.receita-texto h2 {
+  margin-top: 0;
+  color: rgb(200, 65, 83);
+  font-size: 24px;
+  border-bottom: 1px solid rgb(194,237,168);
+  padding-bottom: 8px;
+}
+
+.receita-texto h3 {
+  color: indianred;
+  font-size: 18px;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+.receita-texto ul,
+.receita-texto ol {
+  line-height: 1.5;
+  margin-top: 0;
+  padding-left: 0;
+}
+nav a{
+    background-color: rgb(237,190,229);
+    text-decoration: none;
+    border: 1px solid rgb(190,94,155);
+    padding: 6px 14px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 13px;
+    display: inline-block;
+}
+nav a:hover{
+    background-color: rgb(194,237,168);
+}
+nav a:active{background-color: rgb(190,237,124);
+}
