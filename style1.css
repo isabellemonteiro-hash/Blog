@@ -1,31 +1,131 @@
 /*link do currículo*/
-body{background-color: rgb(255,192,203);}
-h3{color: crimson;}
-p{color: rgb(253, 80, 138);}
-img {border: 3px dashed rgb(247, 112, 202); border-radius: 10px;}
-.link{text-align: center;color: white;background-color: rgb(218, 153, 164); border-radius: 10px; padding: 10px;margin: 20px auto;max-width:  900px;border: 3px double rgb(187, 105, 166)}
-input{border: 2px dashed rgb(247, 112, 202)}
-body{background-image:  url(fundo4.jpg); background-repeat: no-repeat; background-position: center top; background-size: 205% auto;}
-div{background: radial-gradient(rgba(220, 237, 193, 0.863), rgba(255, 169, 165, 0.877));margin: 200px;border-radius: 10px;border: solid green;max-width: 1800px;}
-input{width: 455px;padding: 15px;border: 2px dashed rgb(10, 179, 122);}
-input:focus{border-color: rgb(247, 112, 202);outline: none;}
-.link{background: rgb(218, 153, 164); color: rgb(247, 247, 248);border: 2xp double hotpink;padding: 12px 20px;cursor: pointer;}
-.link:hover{background: rgb(253, 80, 138);}
-.link:active{background: rgb(209, 98, 167);}
-h3{margin: 10px;}
-nav a{
-    background-color: rgb(237,190,229);
-    text-decoration: none;
-    border: 1px solid rgb(190,94,155);
-    padding: 6px 14px;
-    margin: 4px;
-    border-radius: 5px;
-    font-size: 13px;
-    display: inline-block;
-}
-nav a:hover{
-    background-color: rgb(194,237,168);
-}
-nav a:active{background-color: rgb(190,237,124);}
-.botao{position: fixed;bottom: 20px;right: 20px;background-color: rgb(205,240,111);color: rgb(19, 1, 1);padding: 15px 20px;border-radius: 10px;text-decoration: none;}
+body {
+            background-color: rgb(255, 192, 203);
+            background-image: url(fundo4.jpg);
+            background-repeat: no-repeat;
+            background-position: center top;
+            background-size: 205% auto;
+        }
+
+        .container-principal {
+            background: radial-gradient(rgba(220, 237, 193, 0.863), rgba(255, 169, 165, 0.877));
+            margin: 200px;
+            border-radius: 10px;
+            border: solid green;
+            max-width: 1800px;
+        }
+
+        h3 {
+            color: crimson;
+            text-align: justify;
+            letter-spacing: 1px;
+            word-spacing: 1px;
+            line-height: 1.1;
+            font-weight: bold;
+            font-style: italic;
+            margin: 10px;
+        }
+
+        p {
+            color: rgb(253, 80, 138);
+        }
+
+        img {
+            border: 3px dashed rgb(247, 112, 202);
+            border-radius: 10px;
+        }
+
+        .link {
+            text-align: center;
+            color: rgb(247, 247, 248);
+            background: rgb(218, 153, 164);
+            border-radius: 10px;
+            padding: 12px 20px;
+            margin: 20px auto;
+            max-width: 900px;
+            border: 2px double hotpink;
+            cursor: pointer;
+        }
+
+        .link:hover {
+            background: rgb(253, 80, 138);
+        }
+
+        .link:active {
+            background: rgb(209, 98, 167);
+        }
+
+        nav a {
+            background-color: rgb(237, 190, 229);
+            text-decoration: none;
+            border: 1px solid rgb(190, 94, 155);
+            padding: 6px 14px;
+            margin: 4px;
+            border-radius: 5px;
+            font-size: 13px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: rgb(194, 237, 168);
+        }
+
+        nav a:active {
+            background-color: rgb(190, 237, 124);
+        }
+
+        .botao {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: rgb(205, 240, 111);
+            color: rgb(19, 1, 1);
+            padding: 15px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            border: none;
+            transition: 3s;
+            animation: aumentar 2s infinite;
+        }
+
+        .botao:hover {
+            background-color: rgb(236, 59, 157);
+        }
+
+        .botão {
+            transition: 0.5s;
+        }
+
+        .botão:hover {
+            transform: rotate(15deg);
+        }
+
+        @keyframes aumentar {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .lista-sobre-mim {
+            color: rgb(253, 80, 138);
+            line-height: 1.6;
+            padding-left: 24px;
+            max-width: 600px;
+            user-select: none;
+        }
+
+        .lista-sobre-mim li {
+            margin-bottom: 8px;
+        }
+
+        .caixa-item {
+            background-color: rgba(255, 255, 255, 0.55);
+            color: rgb(120, 20, 60);
+            border: 2px dashed rgb(247, 112, 202);
+            padding: 12px 15px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 0 10px 14px 10px;
+            user-select: none;
+        }
 
